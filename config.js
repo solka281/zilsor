@@ -35,7 +35,7 @@ module.exports = {
   AWAKENING_BOSSES_REQUIRED: [1, 3, 5, 8, 12, 16, 20, 25, 30, 35], // Требуемое количество убитых боссов
   
   // VIP подписка
-  ADMIN_USERNAME: 'trimetillllll',
+  ADMIN_USERNAME: 'curseofmurasame',
   VIP_CRYSTAL_REWARD: 500,
   VIP_EMOJI: '💎',
   
