@@ -1,10 +1,15 @@
 module.exports = {
-  BOT_TOKEN: process.env.BOT_TOKEN,
+  // Токены ботов
+  BOT_TOKEN: process.env.BOT_TOKEN, // Токен Telegram бота
+  TOKI_BOT_TOKEN: process.env.TOKI_BOT_TOKEN, // Токен Toki API бота
   
   // URL сервера (Railway автоматически задает RAILWAY_PUBLIC_DOMAIN)
   SERVER_URL: process.env.RAILWAY_PUBLIC_DOMAIN
     ? `https://${process.env.RAILWAY_PUBLIC_DOMAIN}`
     : (process.env.SERVER_URL || 'http://localhost:8080'),
+  
+  // API конфигурация
+  API_TYPE: process.env.API_TYPE || 'telegram', // telegram или toki
   
   // Прокси настройки (раскомментируйте и настройте при необходимости)
   // PROXY: {
@@ -30,7 +35,7 @@ module.exports = {
   RACE_ROLL_GOLD_COST: 0, // Нельзя крутить за золото
   
   // Пробуждение - новая система
-  AWAKENING_CRYSTAL_COST: [5, 10, 15, 20, 25, 30, 35, 40, 45, 50], // Кристаллы за каждый уровень
+  AWAKENING_CRYSTAL_COST: [5, 10, 15, 20, 25, 30, 35, 40, 45, 50], // Кристаллы за каждый уровня
   AWAKENING_FOREST_LEVEL_REQUIRED: [10, 20, 30, 40, 50, 60, 70, 80, 90, 100], // Требуемый уровень леса
   AWAKENING_BOSSES_REQUIRED: [1, 3, 5, 8, 12, 16, 20, 25, 30, 35], // Требуемое количество убитых боссов
   

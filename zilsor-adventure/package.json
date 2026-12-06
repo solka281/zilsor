@@ -1,0 +1,20 @@
+{
+  "name": "zilsor-adventure",
+  "version": "1.0.0",
+  "description": "Zilsor Adventure - Multiplayer dungeon crawler bot",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js",
+    "dev": "nodemon bot.js"
+  },
+  "keywords": ["telegram", "bot", "game", "multiplayer", "dungeon"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "node-telegram-bot-api": "^0.61.0",
+    "sqlite3": "^5.1.6"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
