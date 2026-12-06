@@ -9,12 +9,9 @@
   },
   "scripts": {
     "start": "node bot.js",
-    "start:toki": "node starter.mjs",
-    "start:webapp": "node webapp.mjs",
-    "start:all": "concurrently \"npm run start\" \"npm run start:toki\" \"npm run start:webapp\"",
+    "start:toki": "node toki_bot.js",
     "dev": "nodemon bot.js",
-    "dev:toki": "nodemon starter.mjs",
-    "dev:webapp": "nodemon webapp.mjs",
+    "dev:toki": "nodemon toki_bot.js",
     "build": "npm install",
     "test": "echo \"No tests specified\" && exit 0",
     "lint": "eslint . --ext .js",
@@ -38,9 +35,7 @@
     "node-telegram-bot-api": "^0.66.0",
     "pg": "^8.11.3",
     "sqlite3": "^5.1.7",
-    "toki-api": "^0.1.0",
-    "dotenv": "^16.4.7",
-    "crypto": "^1.0.1"
+    "dotenv": "^16.4.7"
   },
   "devDependencies": {
     "nodemon": "^3.0.2",
